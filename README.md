@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @dethodav - I'm a postdoc at LIGO Caltech
+- 👋 Hi, I’m @dethodav - I'm a professor at URI
 - 👀 I’m interested in gravitational waves!
 - 🌱 I’m currently learning how to make pastries
 - 📫 How to reach me derek.davis [at] ligo.org
